@@ -1026,7 +1026,7 @@
   "c11f7580beeb4e7dd92b": {
     "name": "Defender for Cloud — Release notes",
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "sha256": "13bce7dd9afb20b7a284c2cabe5c38ed1fdff6b7389206c63d9fd6f0684bf506",
+    "sha256": "a01a742eb219da783c57bc8104f5594341091f27fe43beb939d94d7f69f604a8",
     "lines": [
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
@@ -1125,11 +1125,6 @@
       "Update the Defender for SQL Servers on Machines plan configuration : Customers who previously enabled the plan should follow these instructions to update their configuration for automatic registration.",
       "Verify SQL Server instance protection status : After enabling the plan, verify that your SQL Server instances are protected. To resolve deployment issues, see Troubleshoot Defender for SQL Servers on Machines .",
       "After the agent upgrade, your bill might increase if the enhanced agent protects additional SQL Server instances under your enabled Defender for SQL Servers on Machines plan. For billing information, review the Defender for Cloud pricing page .",
-      "Upcoming deprecation of the Machines should have a vulnerability assessment solution recommendation",
-      "September 23, 2026",
-      "As part of the transition to individual recommendations, the Machines should have a vulnerability assessment solution recommendation will be deprecated on December 14, 2026.",
-      "Customers should use individual recommendations in Microsoft Defender for Cloud to review and manage vulnerability assessment coverage.",
-      "For more information, see Transition from grouped to individual recommendations in Defender for Cloud .",
       "AWS GuardDuty coverage status is now shown on the S3 asset page",
       "September 3, 2026",
       "Microsoft Defender for Cloud now shows Amazon GuardDuty coverage status for AWS S3 buckets, in the Cloud security details section of the S3 asset page.",
