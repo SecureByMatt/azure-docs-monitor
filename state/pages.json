@@ -2,7 +2,7 @@
   "5fe7d357eaee8b6a9727": {
     "name": "Azure Virtual Desktop — What's new",
     "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
-    "sha256": "f0560fc3f5be78c2d7e5a54720a3b1f97e0852cfd41de614e827967cc985d91b",
+    "sha256": "2bd1a8a4ed2ce1920a927093dccc4dd8f5e498d13defff362bd773ee97f30251",
     "lines": [
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
@@ -15,6 +15,11 @@
       "Improvements to existing features",
       "Make sure to check back here often to keep up with new updates.",
       "See What's new in documentation , where we highlight new and updated articles for Azure Virtual Desktop.",
+      "December 2026",
+      "Here's what changed in December 2026:",
+      "Azure Virtual Desktop portal defaults to regional deployment scope",
+      "We are beginning a phased rollout of an update to the Azure Virtual Desktop portal experience for new host pool creation. For the 23 Azure regions that support both geographical and regional deployment scopes, Regional will be the default deployment scope selected when creating a new host pool in the Azure portal. Administrators can continue to select Geographical deployment scope when needed. This change updates the default portal selection only and does not affect existing host pools. The change will be rolled out gradually and is expected to be available to all customers by the end of January 2027.",
+      "For more information, see Expanding regional host pools in Azure Virtual Desktop and the path forward .",
       "November 2026",
       "Here's what changed in November 2026:",
       "Direct Stream: the cloud streaming technology powering Azure Virtual Desktop",
