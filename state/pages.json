@@ -2,8 +2,9 @@
   "5fe7d357eaee8b6a9727": {
     "name": "Azure Virtual Desktop — What's new",
     "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
-    "sha256": "2bd1a8a4ed2ce1920a927093dccc4dd8f5e498d13defff362bd773ee97f30251",
+    "sha256": "e97c41bd57d8d155c436f64798be352a8b0b3401d3ea8c2faa28f2d2b131d7f5",
     "lines": [
+      "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
       "What's new in Azure Virtual Desktop?",
@@ -1031,8 +1032,9 @@
   "c11f7580beeb4e7dd92b": {
     "name": "Defender for Cloud — Release notes",
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "sha256": "a01a742eb219da783c57bc8104f5594341091f27fe43beb939d94d7f69f604a8",
+    "sha256": "082fb95d9416fc650eb932f01ab8c5df7d49605d177cf00e08e20d389b118c1e",
     "lines": [
+      "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
       "What's new in Defender for Cloud features",
@@ -1062,7 +1064,7 @@
       "October 20, 2026",
       "The new Defender server security experience expands to include onboarding guidance for Azure and on-premises servers, building on the investigation and access management capabilities released on October 6.",
       "With this update, you can:",
-      "Onboard supported Azure virtual machines and Azure Arc-enabled servers automatically through Defender for Servers.",
+      "Onboard supported Azure virtual machines running server operating systems and Azure Arc-enabled servers automatically through Defender for Servers.",
       "Choose a supported deployment method to onboard Windows and Linux servers manually to Defender for Endpoint.",
       "Connect on-premises servers to Defender for Servers by using Azure Arc or Direct onboarding.",
       "Verify server onboarding and review available offboarding methods.",
@@ -1119,6 +1121,23 @@
       "Desktop, workstation, and mobile devices: Licensed through Defender for Endpoint, where supported.",
       "Servers: Covered through Defender for Servers, billed per server-hour, or standalone Defender for Endpoint for Servers, licensed per device.",
       "When Plan 1 is enabled, billing depends on the server's operating system:",
+      "Defender for Servers: Changes to automatic provisioning following the new billing policy",
+      "Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including Azure Virtual Desktop (AVD) workstation scenarios. The change applies to Plan 1 and Plan 2.",
+      "What changes:",
+      "Existing installations: Windows workstations already onboarded to Microsoft Defender for Endpoint remain onboarded. Verify that they have appropriate workstation licensing.",
+      "New installations: Windows workstations aren't automatically onboarded through Defender for Servers. Use Windows client onboarding and appropriate workstation licensing. For non-persistent virtual desktops, follow the VDI onboarding guidance .",
+      "Applicability:",
+      "This change applies to Defender for Servers Plan 1 and Plan 2.",
+      "Scenarios to review:",
+      "AVD environments that recreate virtual machines during patching or maintenance.",
+      "Environments that add machines during scaling operations.",
+      "Automated deployments that rely on Defender for Servers to onboard Windows workstation operating systems.",
+      "Recommended customer actions:",
+      "Review provisioning and maintenance workflows that create or recreate Windows workstation machines.",
+      "Use a supported Windows client onboarding method and appropriate workstation licensing. For non-persistent virtual desktops, follow the VDI onboarding guidance .",
+      "Validate successful Defender for Endpoint onboarding and device compliance after provisioning and before expanding deployments.",
+      "Review monitoring and compliance policies to detect onboarding failures before they affect users.",
+      "For detailed guidance, see Workstation operating systems .",
       "Billable Server Identification Mechanism Update",
       "This update applies to both Defender for Servers Plan 1 and Plan 2.",
       "Defender for Server service will check for online machines multiple times per hour up from once per hour, and count each deployed machine separately, including machines created from a golden image that share an Azure Arc ID.",
@@ -1632,8 +1651,9 @@
   "6c11f185261ade9dd9ab": {
     "name": "Microsoft Entra — What's new",
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-overview",
-    "sha256": "6b9c83bafe00306bd69f92f98b5f439f67ac977e2f3c568deff488a716987382",
+    "sha256": "8c2b76b87fe5bbcc8015616888d823a2e3097ba1b5f15d92e7738c39c6cb97c2",
     "lines": [
+      "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
       "Microsoft Entra is updated regularly to deliver new features, enhance existing functionality, fix defects, and address customer feedback. The best way to stay current with these developments is to visit What's new in the Microsoft Entra admin center .",
@@ -1701,8 +1721,9 @@
   "456bd83b1e4f170cb884": {
     "name": "Azure Policy — Overview",
     "url": "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
-    "sha256": "c4117bc9349c921b0c7af6b5c7b22619c6477aaee1dfeab8e2040ab555b15016",
+    "sha256": "b0f7b248e21fa07ada6efd427bf34fff6c26de42ba3b2f392f8400902ae30f3d",
     "lines": [
+      "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
       "What is Azure Policy?",
@@ -1829,8 +1850,9 @@
   "c23fac74cb51a1b1113a": {
     "name": "Azure Well-Architected Framework — What's new",
     "url": "https://learn.microsoft.com/en-us/azure/well-architected/whats-new",
-    "sha256": "fa14380ccfd85194474d25e870b7b1cf7167f3bf3f0a108ec05ef3b31db5a671",
+    "sha256": "4f278c9e9683951368b2eb189b63ac907ca788dbfb2e809dd4c5862f0daa07e0",
     "lines": [
+      "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
       "Access to this page requires authorization. You can try changing directories .",
       "What's new in the Azure Well-Architected Framework",
