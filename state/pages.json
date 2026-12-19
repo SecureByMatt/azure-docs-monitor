@@ -2,7 +2,7 @@
   "5fe7d357eaee8b6a9727": {
     "name": "Azure Virtual Desktop — What's new",
     "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
-    "sha256": "e97c41bd57d8d155c436f64798be352a8b0b3401d3ea8c2faa28f2d2b131d7f5",
+    "sha256": "c13b0ea8e6ef41e40ee274ea8a8260f32c4d9cee977fd2b26d453a0e4c84366a",
     "lines": [
       "Documentation index: https://learn.microsoft.com/llms.txt",
       "Access to this page requires authorization. You can try signing in or changing directories .",
@@ -21,6 +21,10 @@
       "Azure Virtual Desktop portal defaults to regional deployment scope",
       "We are beginning a phased rollout of an update to the Azure Virtual Desktop portal experience for new host pool creation. For the 23 Azure regions that support both geographical and regional deployment scopes, Regional will be the default deployment scope selected when creating a new host pool in the Azure portal. Administrators can continue to select Geographical deployment scope when needed. This change updates the default portal selection only and does not affect existing host pools. The change will be rolled out gradually and is expected to be available to all customers by the end of January 2027.",
       "For more information, see Expanding regional host pools in Azure Virtual Desktop and the path forward .",
+      "Modern Auto-Reconnect is now generally available",
+      "Modern Auto-Reconnect is now generally available for Azure Virtual Desktop. When a temporary network interruption occurs, the session stays active on the session host and the client shows a lightweight Connection paused notification instead of a blocking reconnect screen. Powered by Direct Stream Multipath, the session resumes as soon as a network path becomes available, so users keep their open applications and in-progress work without signing in again.",
+      "The phased rollout that began in August 2026 is complete. No additional configuration is required. Users need Windows App for Windows version 2.0.1314.0 or later.",
+      "For more information, see Session Auto-Reconnect in Azure Virtual Desktop .",
       "November 2026",
       "Here's what changed in November 2026:",
       "Direct Stream: the cloud streaming technology powering Azure Virtual Desktop",
